@@ -27,7 +27,7 @@ reqwest = { version = "0.12", default-features = false, features = ["json", "rus
 urlencoding = "2"
 base64 = "0.22"
 rodio = { version = "0.22", features = ["symphonia-all"] }
-lofty = "0.22"
+lofty = "0.26"
 souvlaki = "0.8"
 encoding_rs = "0.8"
 windows = { version = "0.62", features = [
