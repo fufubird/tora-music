@@ -28,7 +28,7 @@ urlencoding = "2"
 base64 = "0.22"
 rodio = { version = "0.22", features = ["symphonia-all"] }
 lofty = "0.22"
-souvlaki = "0.8"
+souvlaki = "0.9"
 encoding_rs = "0.8"
 windows = { version = "0.62", features = [
     "Win32_Foundation",
