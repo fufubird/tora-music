@@ -30,7 +30,7 @@ rodio = { version = "0.22", features = ["symphonia-all"] }
 lofty = "0.22"
 souvlaki = "0.8"
 encoding_rs = "0.8"
-windows = { version = "0.62", features = [
+windows = { version = "0.101", features = [
     "Win32_Foundation",
     "Win32_System_Com",
     "Win32_System_Com_StructuredStorage",
