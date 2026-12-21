@@ -1,0 +1,88 @@
+html, body {
+  background: transparent !important;
+  margin: 0;
+  overflow: hidden;
+  font-family: "Noto Sans SC Variable", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+}
+
+.tray-menu-root {
+  position: fixed;
+  inset: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 9px 8px 8px;
+  border-radius: 16px;
+  background: linear-gradient(150deg, rgba(255, 255, 255, 0.94) 0%, rgba(242, 246, 255, 0.88) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.96);
+  box-shadow:
+    0 14px 36px rgba(43, 72, 140, 0.22),
+    0 4px 12px rgba(43, 72, 140, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 1);
+  backdrop-filter: blur(24px) saturate(1.5);
+  -webkit-backdrop-filter: blur(24px) saturate(1.5);
+  box-sizing: border-box;
+}
+html[data-theme="dark"] .tray-menu-root {
+  background: linear-gradient(150deg, rgba(30, 17, 19, 0.96) 0%, rgba(15, 9, 10, 0.94) 100%);
+  border-color: rgba(255, 255, 255, 0.09);
+  box-shadow:
+    0 14px 36px rgba(0, 0, 0, 0.7),
+    0 0 0 1px rgba(255, 77, 79, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+.tray-menu-title {
+  padding: 1px 9px 5px;
+  font-size: 9.5px;
+  font-weight: 750;
+  letter-spacing: 1.6px;
+  color: var(--text-3, #8a8f9e);
+}
+.tray-menu-item {
+  display: flex;
+  align-items: center;
+  height: 33px;
+  padding: 0 10px;
+  border: none;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--text, #1c2030);
+  font-size: 12.5px;
+  font-weight: 620;
+  text-align: left;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.12s ease, color 0.12s ease;
+}
+.tray-menu-item:hover {
+  background: rgba(77, 107, 245, 0.1);
+  color: #3a54dd;
+}
+.tray-menu-item.danger {
+  color: #d9484d;
+}
+.tray-menu-item.danger:hover {
+  background: rgba(229, 72, 77, 0.1);
+  color: #c9383d;
+}
+html[data-theme="dark"] .tray-menu-title { color: #8a6b6d; }
+html[data-theme="dark"] .tray-menu-item { color: #f2e9e9; }
+html[data-theme="dark"] .tray-menu-item:hover {
+  background: rgba(255, 77, 79, 0.14);
+  color: #ff8b8e;
+}
+html[data-theme="dark"] .tray-menu-item.danger { color: #ff6b6e; }
+.tray-menu-foot {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px 9px 1px;
+  font-size: 9px;
+  letter-spacing: 0.6px;
+  color: var(--text-3, #8a8f9e);
+}
+.tray-menu-foot em {
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+}

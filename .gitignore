@@ -1,0 +1,64 @@
+# Dependencies and build output
+node_modules/
+dist/
+dist-ssr/
+src-tauri/target/
+src-tauri/gen/
+
+# Release packages, logs and local-only working material
+release/
+dev-scripts/
+icon_concepts/
+/screenshots/
+HANDOFF.md
+*.log
+*.msi
+*.exe
+*.pdb
+
+# The mobile edition is maintained as a separate project
+mobile/
+
+# Unused assets from removed desktop experiments; kept on the author's machine only
+src/assets/badges/
+src/assets/ratings/
+src/assets/react.svg
+src/assets/icons/moon.svg
+src/assets/icons/sun.svg
+public/app-icon.png
+public/favicon.png
+public/roarshade.png
+public/roarshade.svg
+public/tauri.svg
+public/vite.svg
+src-tauri/resources/anime4k/
+
+# FFmpeg is fetched separately and never committed
+ffmpeg/*.exe
+ffmpeg/*.dll
+ffmpeg/*.zip
+
+# Local configuration and environment files
+.env
+.env.*
+*.local
+src-tauri/tauri.local.conf.json
+
+# Editors and operating systems
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.fleet/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Tool caches
+.eslintcache
+.stylelintcache
+coverage/
+*.tsbuildinfo

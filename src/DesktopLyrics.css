@@ -1,0 +1,91 @@
+html, body { background: transparent !important; }
+
+.dly-root {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  padding: 4px 20px;
+  box-sizing: border-box;
+  cursor: grab;
+  user-select: none;
+}
+
+.dly-root:active { cursor: grabbing; }
+
+.dly-line {
+  max-width: 100%;
+  font-size: 25px;
+  font-weight: 760;
+  letter-spacing: 0.4px;
+  color: #fff;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-shadow:
+    0 0 2px rgba(0, 0, 0, 0.95),
+    0 2px 6px rgba(0, 0, 0, 0.85),
+    0 0 14px rgba(0, 0, 0, 0.65);
+}
+
+.dly-meta {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.72);
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.9);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+
+.dly-close {
+  position: absolute;
+  top: 2px;
+  right: 6px;
+  width: 24px;
+  height: 24px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.4);
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 15px;
+  line-height: 22px;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.15s ease;
+}
+
+.dly-root:hover .dly-close { opacity: 1; }
+.dly-close:hover { background: rgba(255, 77, 79, 0.75); }
+.dly-close:active:not(:disabled) { transform: none !important; }
+
+
+/* 桌面歌词配色 / 字号 / 布局 / 卡拉OK高亮扫动 */
+.dly-line {
+  font-size: var(--dly-size, 32px);
+  color: var(--dly-font, #fff);
+  background: linear-gradient(
+    90deg,
+    var(--dly-highlight, #64b5f6) 0%,
+    var(--dly-highlight, #64b5f6) var(--dly-progress, 0%),
+    var(--dly-font, #fff) var(--dly-progress, 0%),
+    var(--dly-font, #fff) 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: none;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.85)) drop-shadow(0 0 8px rgba(0, 0, 0, 0.45));
+  will-change: background;
+}
+.dly-meta {
+  color: var(--dly-font, #fff);
+  opacity: 0.68;
+}
+.dly-root.single .dly-meta { display: none; }
+.dly-root.locked { cursor: default; }
+.dly-root.locked:active { cursor: default; }

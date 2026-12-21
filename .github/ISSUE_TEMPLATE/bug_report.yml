@@ -1,0 +1,60 @@
+name: 缺陷报告
+description: 报告可复现的问题
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: 请勿上传真实音乐文件、个人曲库数据库、完整日志或含用户名的路径。安全问题请使用私密漏洞报告。
+  - type: input
+    id: version
+    attributes:
+      label: TORA MUSIC 版本
+      placeholder: v1.2.3
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows 版本
+      placeholder: Windows 11 24H2 x64
+    validations:
+      required: true
+  - type: dropdown
+    id: output
+    attributes:
+      label: 音频输出模式
+      options:
+        - WASAPI 共享
+        - WASAPI 独占
+        - 不确定
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: 请按顺序描述做了什么。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期结果
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际结果
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: 补充信息
+      description: 可附脱敏截图；请先遮盖歌名、文件名和本机路径。
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 隐私确认
+      options:
+        - label: 我已移除个人路径、音频文件、凭据和其他敏感内容。
+          required: true
