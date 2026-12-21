@@ -8,6 +8,8 @@
 
 <p align="center"><a href="README.md">简体中文</a> · <a href="README.en.md">English</a></p>
 
+<p align="center"><a href="https://github.com/fufubird/tora-music/releases/latest"><b>⬇ 下载 Windows 安装包</b></a></p>
+
 TORA MUSIC 把本地曲库、标签与封面、歌词、歌单和播放状态留在你的电脑上。界面提供白蓝与黑红两套玻璃视觉，并为小窗口、沉浸播放、桌面歌词和迷你模式分别设计了独立界面。
 
 ## 功能

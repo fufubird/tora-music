@@ -8,6 +8,8 @@
 
 <p align="center"><a href="README.md">简体中文</a> · <a href="README.en.md">English</a></p>
 
+<p align="center"><a href="https://github.com/fufubird/tora-music/releases/latest"><b>⬇ Download for Windows</b></a></p>
+
 TORA MUSIC keeps your library, tags, covers, lyrics, playlists and playback state on your own computer. It pairs white-blue glass in light mode with black-red glass in dark mode, with dedicated interfaces for the player bar, Now Playing, desktop lyrics and a compact mini player.
 
 ## Features
